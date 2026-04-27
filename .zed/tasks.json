@@ -1,0 +1,9 @@
+[
+  {
+    "label": "ICPC Run C++",
+    "command": "mkdir -p execute && g++ \"$ZED_FILE\" -o \"execute/$ZED_STEM\" && ./\"execute/$ZED_STEM\" < input/INPUT.txt",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+  },
+]
